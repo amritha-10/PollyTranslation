@@ -1,0 +1,1 @@
+Hello AWS Community,  This text will be converted into speech automatically using Polly.
